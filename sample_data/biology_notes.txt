@@ -1,0 +1,55 @@
+Photosynthesis
+
+Photosynthesis happens in the chloroplasts of plant cells. Chlorophyll absorbs mostly red and blue light and reflects green light, which is why leaves look green. The overall process turns carbon dioxide and water into glucose and oxygen using light energy.
+
+Light-dependent reactions
+
+The light-dependent reactions take place in the thylakoid membranes. Light excites electrons in photosystem II, water is split (photolysis) and oxygen is released as a by-product. The energy carried by the electrons is used to make ATP and NADPH.
+
+The Calvin cycle
+
+The Calvin cycle takes place in the stroma. Carbon dioxide is fixed by the enzyme RuBisCO onto a five-carbon sugar called RuBP. ATP and NADPH from the light reactions are used to turn the product into glyceraldehyde 3-phosphate (G3P), which is used to build glucose.
+
+Factors affecting photosynthesis
+
+Light intensity, carbon dioxide concentration and temperature all change the rate. At low light intensity, light is the limiting factor. At high temperatures the enzymes involved begin to denature and the rate falls sharply.
+
+Cell Respiration
+
+Cell respiration releases energy from glucose to make ATP. Aerobic respiration has three stages: glycolysis, the Krebs cycle and the electron transport chain.
+
+Glycolysis
+
+Glycolysis happens in the cytoplasm. One glucose molecule is split into two pyruvate molecules, producing a net gain of 2 ATP and 2 NADH. It does not need oxygen.
+
+Krebs cycle
+
+The Krebs cycle takes place in the mitochondrial matrix. Pyruvate is converted to acetyl-CoA, which enters the cycle and releases carbon dioxide. Each turn produces NADH, FADH2 and a small amount of ATP.
+
+Electron transport chain
+
+The electron transport chain is on the inner mitochondrial membrane. NADH and FADH2 pass electrons along the chain, and the energy is used to pump hydrogen ions across the membrane. The ions flow back through ATP synthase, which makes most of the ATP. Oxygen is the final electron acceptor and forms water.
+
+Genetics
+
+DNA structure and replication
+
+DNA is a double helix made of nucleotides. Adenine pairs with thymine and cytosine pairs with guanine. During replication, helicase unwinds the helix and DNA polymerase builds a new strand on each template. This is called semi-conservative replication.
+
+Mendelian inheritance
+
+Mendel found that traits are controlled by alleles. A dominant allele shows in the phenotype when present, while a recessive allele only shows when two copies are inherited. A cross between two heterozygous parents (Aa x Aa) gives a 3:1 phenotype ratio.
+
+Mutations
+
+A mutation is a change in the DNA sequence. A substitution changes one base, while an insertion or deletion can shift the reading frame and change every amino acid after it.
+
+Enzymes
+
+How enzymes work
+
+Enzymes are biological catalysts. They lower the activation energy of a reaction by binding the substrate at the active site. The induced fit model says the active site changes shape slightly when the substrate binds.
+
+Factors affecting enzyme activity
+
+Temperature, pH and substrate concentration affect enzyme activity. Above the optimum temperature the enzyme denatures and its active site loses its shape. Each enzyme has an optimum pH, for example pepsin works best at about pH 2.
